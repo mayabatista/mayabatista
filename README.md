@@ -58,11 +58,18 @@ resolvidos — antes de chegarem a quem usa o sistema.
 
 ---
 
-## 📊 GitHub
+## 📊 No GitHub
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=mayabatista&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayabatista&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Linguagens mais utilizadas" />
+  <a href="https://github.com/mayabatista?tab=followers">
+    <img src="https://img.shields.io/github/followers/mayabatista?style=flat-square&label=Seguidores&logo=github&color=181717" alt="Seguidores" />
+  </a>
+  <a href="https://github.com/mayabatista?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmayabatista&query=%24.public_repos&label=Reposit%C3%B3rios&style=flat-square&logo=github&color=181717" alt="Repositórios públicos" />
+  </a>
+  <a href="https://github.com/mayabatista">
+    <img src="https://img.shields.io/badge/Perfil-mayabatista-181717?style=flat-square&logo=github&logoColor=white" alt="Perfil no GitHub" />
+  </a>
 </p>
 
 ---
