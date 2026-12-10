@@ -1,43 +1,86 @@
-## Olá, eu sou a Mayara!
+<h1 align="center">Mayara Batista Ferreira</h1>
 
-- 🔭 Hoje trabalho como Analista de Qualidade
-- 🌱 Eu estou estudando Linux
-- 📩 Contate-me no e-mail: mayarabatistaferreiraa@gmail.com
-- 😄 Pronouns: ela / dela 
-<div>
-    <a href="https://github.com/mayabatista">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mayabatista&show_icons=true&theme=barbie&include_all_commits=true&count_private=true"/>
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayabatista&layout=compact&langs_count=16&theme=barbie"/>
-    </a>
-</div>
-<div style="display: inline_block"><br>
-    <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-    <img align="center" alt="Rafa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-    <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" alt="Rafa-Python" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-    <img align="center" alt="Rafa-Csharp" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-    <img align="right" alt="Rafa-yoda" src="https://cdn.discordapp.com/attachments/795358919417397249/825430859581688872/hi.gif">
-</div>
-<a href="https://www.youtube.com/channel/UC_-uuuZbY0AAt9CViNzvc-Q" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank">
-</a>
+<h3 align="center">Analista de Qualidade (QA) · Qualidade de software de ponta a ponta</h3>
 
-<a href="https://instagram.com/rafaballerini" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mayara-batista-ferreira/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mayarabatistaferreiraa@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
+  <a href="https://www.instagram.com/_mmayarabatista/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://github.com/mayabatista">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-<a href="https://www.twitch.tv/rafaballerinii" target="_blank">
-    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank">
-</a>
+---
 
+## 👋 Sobre mim
 
+Sou **Analista de Qualidade (QA)** e atuo para que o software chegue ao usuário final com
+qualidade, estabilidade e uma boa experiência de uso.
 
-<a href="mailto:contato@rafaballerini.tech">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-</a>
+Meu trabalho é olhar para o produto com atenção aos detalhes: entender o que foi proposto,
+verificar como se comporta na prática e garantir que os problemas sejam encontrados — e
+resolvidos — antes de chegarem a quem usa o sistema.
 
-<a href="https://www.linkedin.com/in/rafaella-ballerini-45875016a" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-</a>
+- 🧪 **Qualidade de software** — acompanhamento do produto ao longo do ciclo de desenvolvimento,
+  com foco em prevenção de falhas e melhoria contínua.
+- 🐞 **Atenção aos detalhes** — identificação e descrição clara de problemas, facilitando a
+  comunicação com o time de desenvolvimento.
+- 📚 **Evolução contínua** — atualmente aprofundando conhecimentos em **Linux** e em boas
+  práticas de qualidade.
+- 🤝 **Colaboração** — trabalho próximo de desenvolvimento e produto para alinhar expectativas
+  e elevar o nível de qualidade das entregas.
+
+---
+
+## 🛠️ Conhecimentos
+
+| Área | Conhecimentos |
+| :--- | :--- |
+| **Qualidade** | Testes de software, análise de comportamento do sistema, documentação e reporte de bugs |
+| **Sistemas** | Linux (em aprimoramento), uso de linha de comando |
+| **Ferramentas** | Git e GitHub para versionamento e organização de projetos |
+
+---
+
+## 📌 Atualmente
+
+- 🔭 Atuando como **Analista de Qualidade**
+- 🌱 Estudando **Linux** e boas práticas de QA
+- 💬 Aberta a conversas sobre qualidade de software, testes e carreira em tecnologia
+- 😄 Pronomes: **ela / dela**
+
+---
+
+## 📊 GitHub
+
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=mayabatista&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayabatista&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Linguagens mais utilizadas" />
+</p>
+
+---
+
+## 📫 Vamos conversar?
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mayara-batista-ferreira/">
+    <img src="https://img.shields.io/badge/LinkedIn-Mayara_Batista_Ferreira-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mayarabatistaferreiraa@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-mayarabatistaferreiraa%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
+  <a href="https://www.instagram.com/_mmayarabatista/">
+    <img src="https://img.shields.io/badge/Instagram-@__mmayarabatista-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+
+<p align="center"><i>Qualidade não é um passo do processo — é um jeito de trabalhar.</i></p>
+
+<!-- Perfil mantido por Mayara Batista Ferreira -->
